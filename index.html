@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Runner 3D</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <main id="game">
+
+    <div class="hud">
+      <div class="logo">
+        NEON <span>RUNNER</span>
+        <small>3D ENDLESS DASH</small>
+      </div>
+
+      <div class="stats">
+        <div>
+          <small>SCORE</small>
+          <strong id="score">00000</strong>
+        </div>
+
+        <div>
+          <small>COINS</small>
+          <strong id="coins">00</strong>
+        </div>
+
+        <div>
+          <small>BEST</small>
+          <strong id="best">00000</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="center-screen" id="startScreen">
+      <div class="modal">
+        <div class="tag">3D ARCADE RUNNER</div>
+
+        <h1>NEON<br><span>RUNNER</span></h1>
+
+        <p>
+          Run through the city. Dodge trains,
+          jump barriers and collect coins.
+        </p>
+
+        <button id="startBtn">
+          START RUN ➜
+        </button>
+
+        <div class="keys">
+          ← → MOVE | ↑ JUMP | ↓ SLIDE
+        </div>
+      </div>
+    </div>
+
+    <div class="center-screen hidden" id="gameOverScreen">
+      <div class="modal">
+        <div class="tag">RUN FINISHED</div>
+
+        <h2>GAME <span>OVER</span></h2>
+
+        <p class="final-line">
+          SCORE <strong id="finalScore">0</strong>
+        </p>
+
+        <p class="final-line">
+          COINS <strong id="finalCoins">0</strong>
+        </p>
+
+        <button id="restartBtn">
+          RUN AGAIN ↻
+        </button>
+      </div>
+    </div>
+
+    <div class="touch-controls">
+      <button data-action="left">◀</button>
+      <button data-action="jump">▲</button>
+      <button data-action="slide">▼</button>
+      <button data-action="right">▶</button>
+    </div>
+
+  </main>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
